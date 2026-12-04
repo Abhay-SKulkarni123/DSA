@@ -1,5 +1,4 @@
-package Arrays;
-
+package Arrays.Arrays1;
 import java.util.Scanner;
 
 public class SmallSecondSmallLargeSecondLarge {
