@@ -1,4 +1,4 @@
-package Arrays;
+package Arrays.Arrays1;
 import java.util.*;
 
 public class RemDupsUSA {
@@ -11,8 +11,7 @@ public class RemDupsUSA {
         }
 
         // rem1(arr, n);
-        rem2(arr, n);
-        // rem3(arr, n);
+        // rem2(arr, n);
 
         sc.close();
     }
@@ -53,9 +52,5 @@ public class RemDupsUSA {
         for (int i=0; i<k; i++){
             System.out.print(arr[i] + " ");
         }
-    }
-
-    static void rem3(int[] arr, int n){
-
     }
 }
